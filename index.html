@@ -4,7 +4,350 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Innovaciones del Futuro - Inteligencia Artificial</title>
-  <link rel="stylesheet" href="style.css">
+
+  <!-- === ESTILO FUTURISTA INCLUIDO AQUÍ === -->
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #0a0a0f;
+      color: #e0e0e0;
+      line-height: 1.6;
+      padding-top: 80px;
+      overflow-x: hidden;
+    }
+
+    @keyframes glow {
+      0% { text-shadow: 0 0 5px #00c6ff, 0 0 10px #0078ff, 0 0 20px #00c6ff; }
+      50% { text-shadow: 0 0 10px #00ffff, 0 0 20px #00c6ff, 0 0 30px #0078ff; }
+      100% { text-shadow: 0 0 5px #00c6ff, 0 0 10px #0078ff, 0 0 20px #00c6ff; }
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(10, 10, 15, 0.8);
+      backdrop-filter: blur(10px);
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      z-index: 1000;
+      border-bottom: 1px solid rgba(0, 255, 255, 0.2);
+      box-shadow: 0 0 15px rgba(0, 255, 255, 0.1);
+    }
+
+    header h1 {
+      font-size: 1.6rem;
+      letter-spacing: 1px;
+      color: #00c6ff;
+      animation: glow 3s infinite ease-in-out;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    nav a {
+      color: #00c6ff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #fff;
+      text-shadow: 0 0 8px #00c6ff;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle at 20% 20%, rgba(0,255,255,0.05), transparent 70%),
+                  radial-gradient(circle at 80% 80%, rgba(0,255,255,0.05), transparent 70%);
+      animation: move-bg 20s infinite alternate;
+      z-index: -1;
+    }
+
+    @keyframes move-bg {
+      0% { transform: translate(0, 0); }
+      100% { transform: translate(-10%, -10%); }
+    }
+
+    .hero {
+      background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+                  url('https://images.unsplash.com/photo-1677442136019-21780ecad995') center/cover no-repeat;
+      text-align: center;
+      padding: 150px 20px;
+      color: white;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero h2 {
+      font-size: 2.7rem;
+      margin-bottom: 15px;
+      animation: fadeInDown 1.5s ease;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      color: #d0d0d0;
+      margin-bottom: 30px;
+      animation: fadeInUp 2s ease;
+    }
+
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .btn {
+      background: linear-gradient(90deg, #0078ff, #00c6ff);
+      color: white;
+      padding: 12px 25px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+      display: inline-block;
+      box-shadow: 0 0 10px #00c6ff50;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 0 20px #00c6ff;
+    }
+
+    .content {
+      padding: 80px 10%;
+      text-align: center;
+    }
+
+    .content h2 {
+      font-size: 2rem;
+      color: #00c6ff;
+      margin-bottom: 20px;
+      animation: glow 4s infinite ease-in-out;
+    }
+
+    .content p {
+      font-size: 1.1rem;
+      color: #dcdcdc;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 12px;
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.06);
+      box-shadow: 0 0 25px #00c6ff;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 30px;
+      background-color: rgba(20, 20, 30, 0.7);
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 0 15px rgba(0, 255, 255, 0.05);
+    }
+
+    th, td {
+      padding: 15px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    th {
+      background-color: rgba(0, 198, 255, 0.15);
+      color: #00c6ff;
+      font-weight: 600;
+    }
+
+    tr:hover {
+      background-color: rgba(255, 255, 255, 0.05);
+    }
+
+    .contact form {
+      max-width: 600px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      margin-top: 30px;
+    }
+
+    label {
+      text-align: left;
+      font-weight: 500;
+      color: #00c6ff;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 12px;
+      border-radius: 8px;
+      border: none;
+      background-color: #1a1a1f;
+      color: white;
+      font-size: 1rem;
+    }
+
+    input:focus, textarea:focus {
+      outline: 2px solid #00c6ff;
+      box-shadow: 0 0 10px #00c6ff60;
+    }
+
+    footer {
+      background-color: #0b0b0e;
+      text-align: center;
+      padding: 20px;
+      color: #b0b0b0;
+      border-top: 1px solid rgba(0, 255, 255, 0.2);
+      font-size: 0.9rem;
+    }
+
+    footer strong {
+      color: #00c6ff;
+      text-shadow: 0 0 10px #00c6ff;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .hero h2 {
+        font-size: 2rem;
+      }
+
+      .content {
+        padding: 60px 5%;
+      }
+    }
+	
+	/* === Estilos para tarjetas interactivas (flip) === */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.card {
+  width: 320px;
+  height: 220px;
+  perspective: 1200px;
+  cursor: pointer;
+  outline: none;
+}
+
+.card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.7s cubic-bezier(.2,.9,.3,1);
+  transform-style: preserve-3d;
+  border-radius: 14px;
+}
+
+/* El flip ahora depende de la clase .flipped en la tarjeta */
+.card.flipped .card-inner {
+  transform: rotateY(180deg);
+}
+
+/* Mantener accesibilidad visual al focus */
+.card:focus {
+  box-shadow: 0 0 0 4px rgba(0,198,255,0.12);
+  border-radius: 14px;
+}
+
+/* Lados */
+.card-front, .card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.6);
+}
+
+/* Frente (visible por defecto) */
+.card-front {
+  background: linear-gradient(135deg, rgba(0,120,255,0.95), rgba(0,198,255,0.9));
+  color: #fff;
+  transform: rotateY(0deg);
+}
+
+/* Reverso (aparece al voltear) */
+.card-back {
+  background: linear-gradient(180deg, #07101a, #0f1720);
+  color: #e6f7ff;
+  transform: rotateY(180deg);
+  border: 1px solid rgba(0,198,255,0.12);
+  text-align: left;
+  gap: 8px;
+  overflow: auto;
+}
+
+/* Tipografías pequeñas dentro */
+.card-front h3 { margin-bottom: 6px; font-size: 1.25rem; }
+.card-front .small { font-size: 0.9rem; opacity: 0.9; }
+
+.card-back h4 { margin: 6px 0 4px; font-size: 1rem; color: #9fe6ff; }
+.card-back p, .card-back ul { font-size: 0.95rem; color: #dfefff; margin: 0; padding: 0; }
+.card-back ul { margin-left: 18px; }
+
+@media (max-width: 600px) {
+  .card { width: 90%; height: 230px; }
+  .cards { gap: 18px; }
+}
+
+  </style>
 </head>
 <body>
   <header>
@@ -71,6 +414,132 @@
   </section>
 
   <section id="contacto" class="content contact">
+  <section id="tarjetas" class="content">
+  <h2>Temas Destacados de la Inteligencia Artificial</h2>
+
+  <div class="cards" aria-live="polite">
+    <!-- Tarjeta 1 -->
+    <div class="card" tabindex="0" role="button" aria-pressed="false">
+      <div class="card-inner">
+        <div class="card-front">
+          <h3>Aprendizaje Automático</h3>
+          <p class="small">Modelos que aprenden de datos</p>
+        </div>
+        <div class="card-back">
+          <h4>¿Qué es?</h4>
+          <p>Conjunto de técnicas que permiten a las máquinas mejorar su comportamiento con ejemplos. Incluye aprendizaje supervisado, no supervisado y por refuerzo.</p>
+          <h4>Aplicaciones</h4>
+          <ul>
+            <li>Clasificación de imágenes y texto</li>
+            <li>Predicción de ventas y demanda</li>
+            <li>Sistemas de recomendación (e-commerce, streaming)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tarjeta 2 -->
+    <div class="card" tabindex="0" role="button" aria-pressed="false">
+      <div class="card-inner">
+        <div class="card-front">
+          <h3>Visión por Computadora</h3>
+          <p class="small">Máquinas que ven y entienden imágenes</p>
+        </div>
+        <div class="card-back">
+          <h4>Descripción</h4>
+          <p>Tecnologías que permiten detectar, segmentar y reconocer objetos, escenas y movimientos en imágenes y video.</p>
+          <h4>Ejemplos reales</h4>
+          <ul>
+            <li>Detección de enfermedades en radiografías</li>
+            <li>Control de calidad en fábricas</li>
+            <li>Conducción autónoma (detección de peatones, señales)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tarjeta 3 -->
+    <div class="card" tabindex="0" role="button" aria-pressed="false">
+      <div class="card-inner">
+        <div class="card-front">
+          <h3>Procesamiento del Lenguaje</h3>
+          <p class="small">Entender y generar lenguaje humano</p>
+        </div>
+        <div class="card-back">
+          <h4>¿Cómo funciona?</h4>
+          <p>Modelos lingüísticos transforman texto en vectores numéricos y aprenden patrones para traducir, resumir, responder o generar texto coherente.</p>
+          <h4>Usos</h4>
+          <ul>
+            <li>Asistentes virtuales y chatbots</li>
+            <li>Traducción automática</li>
+            <li>Resumen automático de documentos</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tarjeta 4 -->
+    <div class="card" tabindex="0" role="button" aria-pressed="false">
+      <div class="card-inner">
+        <div class="card-front">
+          <h3>Robótica Inteligente</h3>
+          <p class="small">Robots que toman decisiones</p>
+        </div>
+        <div class="card-back">
+          <h4>Descripción</h4>
+          <p>Combinación de robótica, IA y sensores para crear máquinas que perciben el entorno y ejecutan tareas complejas.</p>
+          <h4>Ejemplos</h4>
+          <ul>
+            <li>Robots quirúrgicos asistidos por IA</li>
+            <li>Robots de logística en almacenes</li>
+            <li>Sistemas colaborativos humano-robot (cobots)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tarjeta 5 -->
+    <div class="card" tabindex="0" role="button" aria-pressed="false">
+      <div class="card-inner">
+        <div class="card-front">
+          <h3>IA en Medicina</h3>
+          <p class="small">Diagnóstico y tratamientos asistidos</p>
+        </div>
+        <div class="card-back">
+          <h4>Impacto</h4>
+          <p>La IA ayuda a detectar patologías temprano, personalizar tratamientos y optimizar recursos hospitalarios.</p>
+          <h4>Casos</h4>
+          <ul>
+            <li>Detección de cáncer en imágenes</li>
+            <li>Modelos predictivos de riesgo</li>
+            <li>Asistentes para historia clínica y toma de decisiones</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tarjeta 6 -->
+    <div class="card" tabindex="0" role="button" aria-pressed="false">
+      <div class="card-inner">
+        <div class="card-front">
+          <h3>Ética y Seguridad</h3>
+          <p class="small">Riesgos y buenas prácticas</p>
+        </div>
+        <div class="card-back">
+          <h4>Temas clave</h4>
+          <ul>
+            <li>Privacidad y protección de datos</li>
+            <li>Sesgos en modelos y decisiones injustas</li>
+            <li>Transparencia y explicabilidad</li>
+          </ul>
+          <h4>Buenas prácticas</h4>
+          <p>Auditorías, datasets balanceados, evaluación continua y supervisión humana en decisiones críticas.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
     <h2>Contáctame</h2>
     <form>
       <label for="nombre">Nombre:</label>
@@ -85,6 +554,60 @@
       <button type="submit" class="btn">Enviar mensaje</button>
     </form>
   </section>
+  <section id="tarjetas">
+  <h2>Temas Destacados de la Inteligencia Artificial</h2>
+
+  <div class="cards">
+    <!-- Tarjeta 1 -->
+    <div class="card">
+      <div class="card-inner">
+        <div class="card-front">
+          <h3>Aprendizaje Automático</h3>
+        </div>
+        <div class="card-back">
+          <p>La IA aprende de los datos mediante algoritmos que mejoran su rendimiento con la experiencia.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tarjeta 2 -->
+    <div class="card">
+      <div class="card-inner">
+        <div class="card-front">
+          <h3>Visión por Computadora</h3>
+        </div>
+        <div class="card-back">
+          <p>Permite a las máquinas ver y reconocer objetos, usada en cámaras y autos inteligentes.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tarjeta 3 -->
+    <div class="card">
+      <div class="card-inner">
+        <div class="card-front">
+          <h3>Procesamiento del Lenguaje</h3>
+        </div>
+        <div class="card-back">
+          <p>La IA entiende y responde a idiomas humanos, como los asistentes virtuales.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tarjeta 4 -->
+    <div class="card">
+      <div class="card-inner">
+        <div class="card-front">
+          <h3>Robótica Inteligente</h3>
+        </div>
+        <div class="card-back">
+          <p>Los robots con IA pueden adaptarse y realizar tareas complejas sin intervención humana.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 
   <footer>
     <p>Creado por <strong>Nicole Cristabel Suriano Avendaño</strong> | Complejo Educativo Marcos Gómez Núñez © 2025</p>
